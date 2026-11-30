@@ -2,7 +2,7 @@
 
 A REST backend for a rental-listing app inspired by Airbnb, built with Flask and Flask-RESTX. It manages users, places, reviews, amenities, cities, and countries, and documents every endpoint with interactive Swagger UI.
 
-**Live demo:** _link added after deploy_. Open it and use **Try it out** on any endpoint. The demo starts with sample listings, and its data resets on every deploy.
+**Live demo:** [holbertonschool-hbnb-v7py.onrender.com](https://holbertonschool-hbnb-v7py.onrender.com). Open it and use **Try it out** on any endpoint. The demo starts with sample listings, and its data resets on every deploy.
 
 > The demo runs on Render's free tier, which sleeps after 15 minutes without traffic. If the page takes up to a minute to load, the server is waking up.
 
